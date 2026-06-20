@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@theme {
+  --color-canvas: #EDF3EE;
+  --color-surface: #FFFFFF;
+  --color-primary-slate: #18221B;
+  --color-secondary-sage: #4A584E;
+  --color-btn-accent: #16A34A;
+  --color-btn-accent-hover: #15803D;
+  --color-btn-hover: #15803D;
+  --color-badge-bg: #E2E8F0;
+  --color-badge-text: #334155;
+
+  --font-sans: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-serif: 'Instrument Serif', Georgia, Cambria, "Times New Roman", Times, serif;
+}
+
+html, body {
+  background-color: var(--color-canvas);
+  color: var(--color-primary-slate);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  margin: 0;
+  padding: 0;
+}

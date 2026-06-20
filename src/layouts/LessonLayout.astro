@@ -1,0 +1,83 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  category: string;
+  difficulty: string;
+  backUrl: string;
+  backText: string;
+}
+
+const { title, description, category, difficulty, backUrl, backText } = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="generator" content={Astro.generator} />
+    
+    <!-- SEO Optimization -->
+    <title>{title} — Arilroot English</title>
+    <meta name="description" content={description} />
+    
+    <!-- Google Fonts Preconnect and Load -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body class="bg-canvas text-primary-slate font-sans antialiased selection:bg-btn-accent/20 selection:text-btn-accent-hover">
+    <!-- Navigation Bar -->
+    <header class="bg-surface/80 backdrop-blur-md sticky top-0 z-50 border-b border-primary-slate/5 transition-all duration-300">
+      <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+        <a href="/" class="flex items-center text-lg md:text-xl tracking-tight text-primary-slate hover:opacity-90 transition-opacity">
+          <span class="font-medium">Arilroot</span>
+          <span class="font-bold ml-1">English</span>
+          <span class="text-btn-accent font-extrabold ml-0.5">.</span>
+        </a>
+        <nav class="flex items-center gap-6 md:gap-8" aria-label="Main Navigation">
+          <a href="/" class="text-sm font-semibold text-primary-slate hover:text-btn-accent transition-colors">Home</a>
+          <a href="/youtube-notes" class="text-sm font-semibold text-secondary-sage hover:text-primary-slate transition-colors">YouTube Notes</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="py-8">
+      <!-- Breadcrumb and Hero Context Block -->
+      <div class="max-w-3xl mx-auto px-6 mb-4">
+        <a href={backUrl} class="inline-flex items-center text-xs font-bold uppercase tracking-wider text-secondary-sage hover:text-btn-accent transition-colors group mb-6">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2 transform group-hover:-translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
+          </svg>
+          {backText}
+        </a>
+        
+        <div class="flex items-center gap-2.5">
+          <span class="bg-badge-bg text-badge-text text-[10px] font-extrabold uppercase tracking-widest px-2.5 py-1 rounded border border-primary-slate/5">{category}</span>
+          <span class="bg-btn-accent/10 text-btn-accent text-[10px] font-extrabold uppercase tracking-widest px-2.5 py-1 rounded border border-btn-accent/10">{difficulty}</span>
+        </div>
+
+        <h1 class="font-serif text-4xl md:text-5xl font-bold text-primary-slate mt-4 leading-tight">
+          {title}
+        </h1>
+        <p class="text-secondary-sage text-base md:text-lg mt-3 leading-relaxed max-w-2xl">
+          {description}
+        </p>
+        <div class="border-b border-primary-slate/5 pt-8"></div>
+      </div>
+
+      <!-- Core Slot -->
+      <slot />
+    </main>
+
+    <!-- Footer -->
+    <footer class="w-full bg-surface py-8 border-t border-primary-slate/5 text-center mt-12">
+      <div class="max-w-3xl mx-auto px-6 text-xs text-secondary-sage">
+        &copy; {new Date().getFullYear()} Arilroot English. Built for maximum readability and visual structure.
+      </div>
+    </footer>
+  </body>
+</html>

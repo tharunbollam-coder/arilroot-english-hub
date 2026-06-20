@@ -1,0 +1,342 @@
+---
+import LessonLayout from '../../layouts/LessonLayout.astro';
+import '../../styles/global.css';
+---
+
+<LessonLayout
+  title="Pronouns Blueprint"
+  description="Simplify sentence construction and avoid repetitive phrasing. Learn how to swap out nouns flawlessly using personal, demonstrative, possessive, reflexive, and relative pronouns."
+  category="Parts of Speech"
+  difficulty="Beginner"
+  backUrl="/"
+  backText="Back to Home"
+>
+  <div class="max-w-3xl mx-auto py-12 px-4 space-y-16">
+
+    <!-- 1. PERSONAL PRONOUNS -->
+    <section class="space-y-6" id="section-personal-pronouns">
+      <!-- Tier A: Section Title -->
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-full bg-secondary-sage text-surface flex items-center justify-center font-bold text-sm" aria-hidden="true">1</div>
+        <h2 class="font-serif text-2xl font-black text-primary-slate tracking-tight">Personal Pronouns</h2>
+      </div>
+
+      <!-- Tier B: Definition Box Card -->
+      <div class="p-6 bg-surface border border-primary-slate/5 rounded-xl flex flex-wrap items-center gap-3 justify-between shadow-2xs">
+        <p class="text-sm md:text-base text-primary-slate leading-relaxed max-w-xl">
+          Personal pronouns represent specific people, animals, or things. They indicate grammatical person (first, second, or third) and number (singular or plural), allowing sentences to flow smoothly without constant repetition.
+        </p>
+        <span class="bg-badge-bg text-badge-text text-[10px] md:text-xs font-bold uppercase tracking-wider px-3 py-1.5 rounded border border-primary-slate/5 max-w-xs md:max-w-md text-right">
+          Swaps out names so you do not repeat the exact same words over and over.
+        </span>
+      </div>
+
+      <!-- Tier C: Word Examples Matrix -->
+      <div class="space-y-3">
+        <h3 class="text-btn-accent text-xs font-bold uppercase tracking-wider">WORD EXAMPLES</h3>
+        <div class="flex flex-wrap gap-2 bg-surface p-4 rounded-xl border border-primary-slate/5">
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">I</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">you</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">he</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">she</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">it</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">we</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">they</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">me</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">him</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">her</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">us</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">them</span>
+        </div>
+      </div>
+
+      <!-- Tier D: Grammar-in-Action Grid -->
+      <div class="space-y-3">
+        <div class="flex items-center text-secondary-sage text-xs font-bold uppercase tracking-wider">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1.5 text-secondary-sage" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2h5.586a1 1 0 0 1 0.707 0.293l5.414 5.414a1 1 0 0 1 0.293 0.707V19a2 2 0 0 1 -2 2z" />
+          </svg>
+          IN A SENTENCE (GRAMMAR IN ACTION)
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Case Card 1 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              Elon Musk runs Tesla, and <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold inline-block">he</span> constantly tweets about artificial intelligence.
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2.5 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              Singular masculine pronoun replacing a specific person.
+            </div>
+          </div>
+          <!-- Case Card 2 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              The developers fixed the code bug, and then <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold inline-block">they</span> deployed the update.
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2.5 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              Plural pronoun substituting for a group of individuals.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. DEMONSTRATIVE PRONOUNS -->
+    <section class="space-y-6" id="section-demonstrative-pronouns">
+      <!-- Tier A: Section Title -->
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-full bg-secondary-sage text-surface flex items-center justify-center font-bold text-sm" aria-hidden="true">2</div>
+        <h2 class="font-serif text-2xl font-black text-primary-slate tracking-tight">Demonstrative Pronouns</h2>
+      </div>
+
+      <!-- Tier B: Definition Box Card -->
+      <div class="p-6 bg-surface border border-primary-slate/5 rounded-xl flex flex-wrap items-center gap-3 justify-between shadow-2xs">
+        <p class="text-sm md:text-base text-primary-slate leading-relaxed max-w-xl">
+          Demonstrative pronouns point directly to specific nouns. They help clarify spatial or temporal relationships, indicating whether things are singular or plural, and whether they are near or far from the speaker.
+        </p>
+        <span class="bg-badge-bg text-badge-text text-[10px] md:text-xs font-bold uppercase tracking-wider px-3 py-1.5 rounded border border-primary-slate/5 max-w-xs md:max-w-md text-right">
+          Points directly to specific things that are either close to you or far away.
+        </span>
+      </div>
+
+      <!-- Tier C: Word Examples Matrix -->
+      <div class="space-y-3">
+        <h3 class="text-btn-accent text-xs font-bold uppercase tracking-wider">WORD EXAMPLES</h3>
+        <div class="flex flex-wrap gap-2 bg-surface p-4 rounded-xl border border-primary-slate/5">
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">This</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">that</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">these</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">those</span>
+        </div>
+      </div>
+
+      <!-- Tier D: Grammar-in-Action Grid -->
+      <div class="space-y-3">
+        <div class="flex items-center text-secondary-sage text-xs font-bold uppercase tracking-wider">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1.5 text-secondary-sage" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2h5.586a1 1 0 0 1 0.707 0.293l5.414 5.414a1 1 0 0 1 0.293 0.707V19a2 2 0 0 1 -2 2z" />
+          </svg>
+          IN A SENTENCE (GRAMMAR IN ACTION)
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Case Card 1 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold inline-block">This</span> is the exact setup I use to record my YouTube videos.
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2.5 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              Points directly to a specific singular object nearby.
+            </div>
+          </div>
+          <!-- Case Card 2 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              Look at those flying drones over there; <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold inline-block">those</span> are controlled by AI.
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2.5 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              Points directly to a specific plural group of objects farther away.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. POSSESSIVE PRONOUNS -->
+    <section class="space-y-6" id="section-possessive-pronouns">
+      <!-- Tier A: Section Title -->
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-full bg-secondary-sage text-surface flex items-center justify-center font-bold text-sm" aria-hidden="true">3</div>
+        <h2 class="font-serif text-2xl font-black text-primary-slate tracking-tight">Possessive Pronouns</h2>
+      </div>
+
+      <!-- Tier B: Definition Box Card -->
+      <div class="p-6 bg-surface border border-primary-slate/5 rounded-xl flex flex-wrap items-center gap-3 justify-between shadow-2xs">
+        <p class="text-sm md:text-base text-primary-slate leading-relaxed max-w-xl">
+          Possessive pronouns demonstrate ownership or possession of property, relationships, or conceptual objects. They take the place of possessive noun phrases to prevent wordy phrasing.
+        </p>
+        <span class="bg-badge-bg text-badge-text text-[10px] md:text-xs font-bold uppercase tracking-wider px-3 py-1.5 rounded border border-primary-slate/5 max-w-xs md:max-w-md text-right">
+          Shows exactly who owns something without needing to repeat the object name.
+        </span>
+      </div>
+
+      <!-- Tier C: Word Examples Matrix -->
+      <div class="space-y-3">
+        <h3 class="text-btn-accent text-xs font-bold uppercase tracking-wider">WORD EXAMPLES</h3>
+        <div class="flex flex-wrap gap-2 bg-surface p-4 rounded-xl border border-primary-slate/5">
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">mine</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">yours</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">his</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">hers</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">ours</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">theirs</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">its</span>
+        </div>
+      </div>
+
+      <!-- Tier D: Grammar-in-Action Grid -->
+      <div class="space-y-3">
+        <div class="flex items-center text-secondary-sage text-xs font-bold uppercase tracking-wider">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1.5 text-secondary-sage" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2h5.586a1 1 0 0 1 0.707 0.293l5.414 5.414a1 1 0 0 1 0.293 0.707V19a2 2 0 0 1 -2 2z" />
+          </svg>
+          IN A SENTENCE (GRAMMAR IN ACTION)
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Case Card 1 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              I finally finished editing the thumbnail, so the final graphic is <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold inline-block">mine</span>.
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2.5 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              Demonstrates absolute individual ownership of a digital asset.
+            </div>
+          </div>
+          <!-- Case Card 2 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              Alex won the custom PC setup, and the gaming rig is now <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold inline-block">his</span>.
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2.5 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              Demonstrates singular masculine ownership of property.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. REFLEXIVE PRONOUNS -->
+    <section class="space-y-6" id="section-reflexive-pronouns">
+      <!-- Tier A: Section Title -->
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-full bg-secondary-sage text-surface flex items-center justify-center font-bold text-sm" aria-hidden="true">4</div>
+        <h2 class="font-serif text-2xl font-black text-primary-slate tracking-tight">Reflexive Pronouns</h2>
+      </div>
+
+      <!-- Tier B: Definition Box Card -->
+      <div class="p-6 bg-surface border border-primary-slate/5 rounded-xl flex flex-wrap items-center gap-3 justify-between shadow-2xs">
+        <p class="text-sm md:text-base text-primary-slate leading-relaxed max-w-xl">
+          Reflexive pronouns are utilized when the object of a verb is identical to its subject. The action initiated by the subject flows directly back to the actor performing it.
+        </p>
+        <span class="bg-badge-bg text-badge-text text-[10px] md:text-xs font-bold uppercase tracking-wider px-3 py-1.5 rounded border border-primary-slate/5 max-w-xs md:max-w-md text-right">
+          Sends the action of the sentence straight back to the person or thing that did it.
+        </span>
+      </div>
+
+      <!-- Tier C: Word Examples Matrix -->
+      <div class="space-y-3">
+        <h3 class="text-btn-accent text-xs font-bold uppercase tracking-wider">WORD EXAMPLES</h3>
+        <div class="flex flex-wrap gap-2 bg-surface p-4 rounded-xl border border-primary-slate/5">
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">myself</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">yourself</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">himself</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">herself</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">itself</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">ourselves</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">themselves</span>
+        </div>
+      </div>
+
+      <!-- Tier D: Grammar-in-Action Grid -->
+      <div class="space-y-3">
+        <div class="flex items-center text-secondary-sage text-xs font-bold uppercase tracking-wider">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1.5 text-secondary-sage" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2h5.586a1 1 0 0 1 0.707 0.293l5.414 5.414a1 1 0 0 1 0.293 0.707V19a2 2 0 0 1 -2 2z" />
+          </svg>
+          IN A SENTENCE (GRAMMAR IN ACTION)
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Case Card 1 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              The smart application processes data and updates <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold inline-block">itself</span> automatically overnight.
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2.5 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              Reflects the operational action back onto the non-human subject entity.
+            </div>
+          </div>
+          <!-- Case Card 2 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              You need to push through the code challenges and believe in <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold inline-block">yourself</span>.
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2.5 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              Reflects the psychological action back onto the second-person individual.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. RELATIVE PRONOUNS -->
+    <section class="space-y-6" id="section-relative-pronouns">
+      <!-- Tier A: Section Title -->
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-full bg-secondary-sage text-surface flex items-center justify-center font-bold text-sm" aria-hidden="true">5</div>
+        <h2 class="font-serif text-2xl font-black text-primary-slate tracking-tight">Relative Pronouns</h2>
+      </div>
+
+      <!-- Tier B: Definition Box Card -->
+      <div class="p-6 bg-surface border border-primary-slate/5 rounded-xl flex flex-wrap items-center gap-3 justify-between shadow-2xs">
+        <p class="text-sm md:text-base text-primary-slate leading-relaxed max-w-xl">
+          Relative pronouns introduce relative (adjective) dependent clauses, linking them directly to an independent clause noun. They add crucial descriptive details or attributes to people, animals, or objects.
+        </p>
+        <span class="bg-badge-bg text-badge-text text-[10px] md:text-xs font-bold uppercase tracking-wider px-3 py-1.5 rounded border border-primary-slate/5 max-w-xs md:max-w-md text-right">
+          Connect two separate thoughts together by adding extra details about a person or thing.
+        </span>
+      </div>
+
+      <!-- Tier C: Word Examples Matrix -->
+      <div class="space-y-3">
+        <h3 class="text-btn-accent text-xs font-bold uppercase tracking-wider">WORD EXAMPLES</h3>
+        <div class="flex flex-wrap gap-2 bg-surface p-4 rounded-xl border border-primary-slate/5">
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">who</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">which</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">that</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">whom</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">whose</span>
+        </div>
+      </div>
+
+      <!-- Tier D: Grammar-in-Action Grid -->
+      <div class="space-y-3">
+        <div class="flex items-center text-secondary-sage text-xs font-bold uppercase tracking-wider">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1.5 text-secondary-sage" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2h5.586a1 1 0 0 1 0.707 0.293l5.414 5.414a1 1 0 0 1 0.293 0.707V19a2 2 0 0 1 -2 2z" />
+          </svg>
+          IN A SENTENCE (GRAMMAR IN ACTION)
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Case Card 1 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              The video editor <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold inline-block">who</span> compiled my compilation layout did a phenomenal job.
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2.5 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              Seamlessly connects a specific human subject to an analytical clause.
+            </div>
+          </div>
+          <!-- Case Card 2 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              Here is the high-performance laptop <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold inline-block">that</span> features the upgraded 4K display.
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2.5 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              Connects a specific non-human object identifier to a descriptive modifying phrase.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</LessonLayout>

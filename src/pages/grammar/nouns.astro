@@ -1,0 +1,499 @@
+---
+import LessonLayout from '../../layouts/LessonLayout.astro';
+import '../../styles/global.css';
+---
+
+<LessonLayout
+  title="Nouns Blueprint"
+  description="Master the foundation of English sentences. Learn the difference between proper, common, material, abstract, collective, countable, and uncountable nouns in a hyper-structured visual card blueprint."
+  category="Parts of Speech"
+  difficulty="Beginner"
+  backUrl="/"
+  backText="Back to Home"
+>
+  <div class="max-w-3xl mx-auto py-12 px-4 space-y-16">
+
+    <!-- 1. PROPER NOUN -->
+    <section class="space-y-6" id="section-proper-nouns">
+      <!-- Tier A: Section Title -->
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-full bg-secondary-sage text-surface flex items-center justify-center font-bold text-sm" aria-hidden="true">1</div>
+        <h2 class="font-serif text-2xl font-black text-primary-slate tracking-tight">Proper Noun</h2>
+      </div>
+
+      <!-- Tier B: Definition Box Card -->
+      <div class="p-6 bg-surface border border-primary-slate/5 rounded-xl flex flex-wrap items-center gap-3 justify-between shadow-2xs">
+        <p class="text-sm md:text-base text-primary-slate leading-relaxed max-w-xl">
+          Proper nouns name a specific, unique person, place, thing, or brand. They refer to distinct entities and must always be capitalized regardless of where they appear in a sentence.
+        </p>
+        <span class="bg-badge-bg text-badge-text text-[10px] md:text-xs font-bold uppercase tracking-wider px-3 py-1 rounded border border-primary-slate/5">
+          Always Capitalized
+        </span>
+      </div>
+
+      <!-- Tier C: Word Examples Matrix -->
+      <div class="space-y-3">
+        <h3 class="text-btn-accent text-xs font-bold uppercase tracking-wider">WORD EXAMPLES</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 bg-surface p-4 rounded-xl border border-primary-slate/5">
+          <div class="space-y-1.5">
+            <div class="text-[10px] font-bold text-secondary-sage uppercase tracking-wider">Person</div>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="bg-badge-bg text-badge-text text-xs font-semibold px-2.5 py-1 rounded-full border border-primary-slate/5">Cristiano Ronaldo</span>
+              <span class="bg-badge-bg text-badge-text text-xs font-semibold px-2.5 py-1 rounded-full border border-primary-slate/5">Alex</span>
+            </div>
+          </div>
+          <div class="space-y-1.5">
+            <div class="text-[10px] font-bold text-secondary-sage uppercase tracking-wider">Place</div>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="bg-badge-bg text-badge-text text-xs font-semibold px-2.5 py-1 rounded-full border border-primary-slate/5">London</span>
+              <span class="bg-badge-bg text-badge-text text-xs font-semibold px-2.5 py-1 rounded-full border border-primary-slate/5">New York</span>
+            </div>
+          </div>
+          <div class="space-y-1.5">
+            <div class="text-[10px] font-bold text-secondary-sage uppercase tracking-wider">Thing</div>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="bg-badge-bg text-badge-text text-xs font-semibold px-2.5 py-1 rounded-full border border-primary-slate/5">iPhone</span>
+              <span class="bg-badge-bg text-badge-text text-xs font-semibold px-2.5 py-1 rounded-full border border-primary-slate/5">PlayStation</span>
+            </div>
+          </div>
+          <div class="space-y-1.5">
+            <div class="text-[10px] font-bold text-secondary-sage uppercase tracking-wider">Brand</div>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="bg-badge-bg text-badge-text text-xs font-semibold px-2.5 py-1 rounded-full border border-primary-slate/5">Google</span>
+              <span class="bg-badge-bg text-badge-text text-xs font-semibold px-2.5 py-1 rounded-full border border-primary-slate/5">Nike</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tier D: Grammar-in-Action Grid -->
+      <div class="space-y-3">
+        <div class="flex items-center text-secondary-sage text-xs font-bold uppercase tracking-wider">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1.5 text-secondary-sage" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2h5.586a1 1 0 0 1 0.707 0.293l5.414 5.414a1 1 0 0 1 0.293 0.707V19a2 2 0 0 1 -2 2z" />
+          </svg>
+          IN A SENTENCE (GRAMMAR IN ACTION)
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Case Card 1 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold inline-block">Cristiano Ronaldo</span> plays football brilliantly.
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2.5 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              Specific name of a real individual athlete.
+            </div>
+          </div>
+          <!-- Case Card 2 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              He bought a brand new <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold inline-block">iPhone</span> yesterday.
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2.5 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              Specific name of a distinct branded technology item.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. COMMON NOUN -->
+    <section class="space-y-6" id="section-common-nouns">
+      <!-- Tier A: Section Title -->
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-full bg-secondary-sage text-surface flex items-center justify-center font-bold text-sm" aria-hidden="true">2</div>
+        <h2 class="font-serif text-2xl font-black text-primary-slate tracking-tight">Common Noun</h2>
+      </div>
+
+      <!-- Tier B: Definition Box Card -->
+      <div class="p-6 bg-surface border border-primary-slate/5 rounded-xl flex flex-wrap items-center gap-3 justify-between shadow-2xs">
+        <p class="text-sm md:text-base text-primary-slate leading-relaxed max-w-xl">
+          Common nouns designate general, non-specific people, places, things, or ideas. Unlike proper nouns, they are generic terms and are not capitalized unless they begin a sentence.
+        </p>
+        <span class="bg-badge-bg text-badge-text text-[10px] md:text-xs font-bold uppercase tracking-wider px-3 py-1 rounded border border-primary-slate/5">
+          Not Capitalized
+        </span>
+      </div>
+
+      <!-- Tier C: Word Examples Matrix -->
+      <div class="space-y-3">
+        <h3 class="text-btn-accent text-xs font-bold uppercase tracking-wider">WORD EXAMPLES</h3>
+        <div class="grid grid-cols-2 md:grid-cols-4 gap-4 bg-surface p-4 rounded-xl border border-primary-slate/5">
+          <div class="space-y-1.5">
+            <div class="text-[10px] font-bold text-secondary-sage uppercase tracking-wider">Person</div>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="bg-badge-bg text-badge-text text-xs font-semibold px-2.5 py-1 rounded-full border border-primary-slate/5">player</span>
+              <span class="bg-badge-bg text-badge-text text-xs font-semibold px-2.5 py-1 rounded-full border border-primary-slate/5">boy</span>
+            </div>
+          </div>
+          <div class="space-y-1.5">
+            <div class="text-[10px] font-bold text-secondary-sage uppercase tracking-wider">Place</div>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="bg-badge-bg text-badge-text text-xs font-semibold px-2.5 py-1 rounded-full border border-primary-slate/5">city</span>
+              <span class="bg-badge-bg text-badge-text text-xs font-semibold px-2.5 py-1 rounded-full border border-primary-slate/5">country</span>
+            </div>
+          </div>
+          <div class="space-y-1.5">
+            <div class="text-[10px] font-bold text-secondary-sage uppercase tracking-wider">Thing</div>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="bg-badge-bg text-badge-text text-xs font-semibold px-2.5 py-1 rounded-full border border-primary-slate/5">phone</span>
+              <span class="bg-badge-bg text-badge-text text-xs font-semibold px-2.5 py-1 rounded-full border border-primary-slate/5">gadget</span>
+            </div>
+          </div>
+          <div class="space-y-1.5">
+            <div class="text-[10px] font-bold text-secondary-sage uppercase tracking-wider">Brand/Company</div>
+            <div class="flex flex-wrap gap-1.5">
+              <span class="bg-badge-bg text-badge-text text-xs font-semibold px-2.5 py-1 rounded-full border border-primary-slate/5">company</span>
+              <span class="bg-badge-bg text-badge-text text-xs font-semibold px-2.5 py-1 rounded-full border border-primary-slate/5">brand</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Tier D: Grammar-in-Action Grid -->
+      <div class="space-y-3">
+        <div class="flex items-center text-secondary-sage text-xs font-bold uppercase tracking-wider">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1.5 text-secondary-sage" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2h5.586a1 1 0 0 1 0.707 0.293l5.414 5.414a1 1 0 0 1 0.293 0.707V19a2 2 0 0 1 -2 2z" />
+          </svg>
+          IN A SENTENCE (GRAMMAR IN ACTION)
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Case Card 1 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              The <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold inline-block">player</span> ran across the field.
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2.5 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              General term for any individual playing a sport.
+            </div>
+          </div>
+          <!-- Case Card 2 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              This electronic <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold inline-block">gadget</span> saves a lot of time.
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2.5 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              General term for any unnamed hardware mechanism.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. MATERIAL NOUN -->
+    <section class="space-y-6" id="section-material-nouns">
+      <!-- Tier A: Section Title -->
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-full bg-secondary-sage text-surface flex items-center justify-center font-bold text-sm" aria-hidden="true">3</div>
+        <h2 class="font-serif text-2xl font-black text-primary-slate tracking-tight">Material Noun</h2>
+      </div>
+
+      <!-- Tier B: Definition Box Card -->
+      <div class="p-6 bg-surface border border-primary-slate/5 rounded-xl flex flex-wrap items-center gap-3 justify-between shadow-2xs">
+        <p class="text-sm md:text-base text-primary-slate leading-relaxed max-w-xl">
+          Material nouns refer to raw substances, organic materials, or primary ingredients harvested from nature or created industrially, from which other tangible things are made.
+        </p>
+        <span class="bg-badge-bg text-badge-text text-[10px] md:text-xs font-bold uppercase tracking-wider px-3 py-1 rounded border border-primary-slate/5">
+          Raw Substance
+        </span>
+      </div>
+
+      <!-- Tier C: Word Examples Matrix -->
+      <div class="space-y-3">
+        <h3 class="text-btn-accent text-xs font-bold uppercase tracking-wider">WORD EXAMPLES</h3>
+        <div class="flex flex-wrap gap-2 bg-surface p-4 rounded-xl border border-primary-slate/5">
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3.5 py-1.5 rounded-full border border-primary-slate/5">Plastic</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3.5 py-1.5 rounded-full border border-primary-slate/5">Steel</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3.5 py-1.5 rounded-full border border-primary-slate/5">Water</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3.5 py-1.5 rounded-full border border-primary-slate/5">Wood</span>
+        </div>
+      </div>
+
+      <!-- Tier D: Grammar-in-Action Grid -->
+      <div class="space-y-3">
+        <div class="flex items-center text-secondary-sage text-xs font-bold uppercase tracking-wider">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1.5 text-secondary-sage" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2h5.586a1 1 0 0 1 0.707 0.293l5.414 5.414a1 1 0 0 1 0.293 0.707V19a2 2 0 0 1 -2 2z" />
+          </svg>
+          IN A SENTENCE (GRAMMAR IN ACTION)
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Case Card 1 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              This durable bottle is made of <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold inline-block">plastic</span>.
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2.5 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              Raw manufacturing substance used to form containers.
+            </div>
+          </div>
+          <!-- Case Card 2 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              Modern bridges are constructed with heavy <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold inline-block">steel</span>.
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2.5 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              Raw industrial alloy substance used in civil engineering.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. ABSTRACT NOUN -->
+    <section class="space-y-6" id="section-abstract-nouns">
+      <!-- Tier A: Section Title -->
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-full bg-secondary-sage text-surface flex items-center justify-center font-bold text-sm" aria-hidden="true">4</div>
+        <h2 class="font-serif text-2xl font-black text-primary-slate tracking-tight">Abstract Noun</h2>
+      </div>
+
+      <!-- Tier B: Definition Box Card -->
+      <div class="p-6 bg-surface border border-primary-slate/5 rounded-xl flex flex-wrap items-center gap-3 justify-between shadow-2xs">
+        <p class="text-sm md:text-base text-primary-slate leading-relaxed max-w-xl">
+          Abstract nouns represent concepts, emotions, states of being, qualities, or ideas. They are completely intangible, meaning they cannot be seen, heard, smelled, tasted, or touched.
+        </p>
+        <span class="bg-badge-bg text-badge-text text-[10px] md:text-xs font-bold uppercase tracking-wider px-3 py-1 rounded border border-primary-slate/5">
+          Intangible Concept
+        </span>
+      </div>
+
+      <!-- Tier C: Word Examples Matrix -->
+      <div class="space-y-3">
+        <h3 class="text-btn-accent text-xs font-bold uppercase tracking-wider">WORD EXAMPLES</h3>
+        <div class="flex flex-wrap gap-2 bg-surface p-4 rounded-xl border border-primary-slate/5">
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3.5 py-1.5 rounded-full border border-primary-slate/5">Success</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3.5 py-1.5 rounded-full border border-primary-slate/5">Anger</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3.5 py-1.5 rounded-full border border-primary-slate/5">Happiness</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3.5 py-1.5 rounded-full border border-primary-slate/5">Time</span>
+        </div>
+      </div>
+
+      <!-- Tier D: Grammar-in-Action Grid -->
+      <div class="space-y-3">
+        <div class="flex items-center text-secondary-sage text-xs font-bold uppercase tracking-wider">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1.5 text-secondary-sage" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2h5.586a1 1 0 0 1 0.707 0.293l5.414 5.414a1 1 0 0 1 0.293 0.707V19a2 2 0 0 1 -2 2z" />
+          </svg>
+          IN A SENTENCE (GRAMMAR IN ACTION)
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Case Card 1 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold inline-block">Success</span> requires patience and consistent hard work.
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2.5 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              An intangible state of accomplishment that cannot be physically touched.
+            </div>
+          </div>
+          <!-- Case Card 2 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              His facial expression showed pure <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold inline-block">happiness</span>.
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2.5 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              An internal emotional state or feeling.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. COLLECTIVE NOUN -->
+    <section class="space-y-6" id="section-collective-nouns">
+      <!-- Tier A: Section Title -->
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-full bg-secondary-sage text-surface flex items-center justify-center font-bold text-sm" aria-hidden="true">5</div>
+        <h2 class="font-serif text-2xl font-black text-primary-slate tracking-tight">Collective Noun</h2>
+      </div>
+
+      <!-- Tier B: Definition Box Card -->
+      <div class="p-6 bg-surface border border-primary-slate/5 rounded-xl flex flex-wrap items-center gap-3 justify-between shadow-2xs">
+        <p class="text-sm md:text-base text-primary-slate leading-relaxed max-w-xl">
+          Collective nouns denote a single group, assembly, or collection of distinct individuals, animals, or objects considered as one unified singular entity.
+        </p>
+        <span class="bg-badge-bg text-badge-text text-[10px] md:text-xs font-bold uppercase tracking-wider px-3 py-1 rounded border border-primary-slate/5">
+          Group Entity
+        </span>
+      </div>
+
+      <!-- Tier C: Word Examples Matrix -->
+      <div class="space-y-3">
+        <h3 class="text-btn-accent text-xs font-bold uppercase tracking-wider">WORD EXAMPLES</h3>
+        <div class="flex flex-wrap gap-2 bg-surface p-4 rounded-xl border border-primary-slate/5">
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3.5 py-1.5 rounded-full border border-primary-slate/5">Team</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3.5 py-1.5 rounded-full border border-primary-slate/5">Crowd</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3.5 py-1.5 rounded-full border border-primary-slate/5">Pack</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3.5 py-1.5 rounded-full border border-primary-slate/5">Class</span>
+        </div>
+      </div>
+
+      <!-- Tier D: Grammar-in-Action Grid -->
+      <div class="space-y-3">
+        <div class="flex items-center text-secondary-sage text-xs font-bold uppercase tracking-wider">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1.5 text-secondary-sage" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2h5.586a1 1 0 0 1 0.707 0.293l5.414 5.414a1 1 0 0 1 0.293 0.707V19a2 2 0 0 1 -2 2z" />
+          </svg>
+          IN A SENTENCE (GRAMMAR IN ACTION)
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Case Card 1 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              Our local <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold inline-block">team</span> won the championship trophy.
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2.5 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              A single organized group consisting of multiple active players.
+            </div>
+          </div>
+          <!-- Case Card 2 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              The loud <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold inline-block">crowd</span> cheered when the music started.
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2.5 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              A single large gathering of multiple individual human beings.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. COUNTABLE NOUN -->
+    <section class="space-y-6" id="section-countable-nouns">
+      <!-- Tier A: Section Title -->
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-full bg-secondary-sage text-surface flex items-center justify-center font-bold text-sm" aria-hidden="true">6</div>
+        <h2 class="font-serif text-2xl font-black text-primary-slate tracking-tight">Countable Noun</h2>
+      </div>
+
+      <!-- Tier B: Definition Box Card -->
+      <div class="p-6 bg-surface border border-primary-slate/5 rounded-xl flex flex-wrap items-center gap-3 justify-between shadow-2xs">
+        <p class="text-sm md:text-base text-primary-slate leading-relaxed max-w-xl">
+          Countable nouns refer to items, people, or concepts that exist as separate, individual units that can be numerically counted. They support both singular and plural grammatical forms.
+        </p>
+        <span class="bg-badge-bg text-badge-text text-[10px] md:text-xs font-bold uppercase tracking-wider px-3 py-1 rounded border border-primary-slate/5">
+          Has Plural Form
+        </span>
+      </div>
+
+      <!-- Tier C: Word Examples Matrix -->
+      <div class="space-y-3">
+        <h3 class="text-btn-accent text-xs font-bold uppercase tracking-wider">WORD EXAMPLES</h3>
+        <div class="flex flex-wrap gap-2 bg-surface p-4 rounded-xl border border-primary-slate/5">
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3.5 py-1.5 rounded-full border border-primary-slate/5">Camera (cameras)</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3.5 py-1.5 rounded-full border border-primary-slate/5">Car (cars)</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3.5 py-1.5 rounded-full border border-primary-slate/5">Pen (pens)</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3.5 py-1.5 rounded-full border border-primary-slate/5">Dog (dogs)</span>
+        </div>
+      </div>
+
+      <!-- Tier D: Grammar-in-Action Grid -->
+      <div class="space-y-3">
+        <div class="flex items-center text-secondary-sage text-xs font-bold uppercase tracking-wider">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1.5 text-secondary-sage" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2h5.586a1 1 0 0 1 0.707 0.293l5.414 5.414a1 1 0 0 1 0.293 0.707V19a2 2 0 0 1 -2 2z" />
+          </svg>
+          IN A SENTENCE (GRAMMAR IN ACTION)
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Case Card 1 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              She bought two professional <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold inline-block">cameras</span> for the video shoot.
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2.5 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              Plural form of a tangible device that can be individually enumerated.
+            </div>
+          </div>
+          <!-- Case Card 2 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              The family owns a sleek electric <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold inline-block">car</span>.
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2.5 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              A singular distinct item that can be counted numerically.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7. UNCOUNTABLE NOUN -->
+    <section class="space-y-6" id="section-uncountable-nouns">
+      <!-- Tier A: Section Title -->
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-full bg-secondary-sage text-surface flex items-center justify-center font-bold text-sm" aria-hidden="true">7</div>
+        <h2 class="font-serif text-2xl font-black text-primary-slate tracking-tight">Uncountable Noun</h2>
+      </div>
+
+      <!-- Tier B: Definition Box Card -->
+      <div class="p-6 bg-surface border border-primary-slate/5 rounded-xl flex flex-wrap items-center gap-3 justify-between shadow-2xs">
+        <p class="text-sm md:text-base text-primary-slate leading-relaxed max-w-xl">
+          Uncountable nouns (mass nouns) refer to abstract concepts, solid or liquid substances, or bulk materials that cannot be counted as separate, discrete individual items. They do not possess a standard plural form.
+        </p>
+        <span class="bg-badge-bg text-badge-text text-[10px] md:text-xs font-bold uppercase tracking-wider px-3 py-1 rounded border border-primary-slate/5">
+          No Plural Form
+        </span>
+      </div>
+
+      <!-- Tier C: Word Examples Matrix -->
+      <div class="space-y-3">
+        <h3 class="text-btn-accent text-xs font-bold uppercase tracking-wider">WORD EXAMPLES</h3>
+        <div class="flex flex-wrap gap-2 bg-surface p-4 rounded-xl border border-primary-slate/5">
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3.5 py-1.5 rounded-full border border-primary-slate/5">Rain</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3.5 py-1.5 rounded-full border border-primary-slate/5">Music</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3.5 py-1.5 rounded-full border border-primary-slate/5">Salt</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3.5 py-1.5 rounded-full border border-primary-slate/5">Money</span>
+        </div>
+      </div>
+
+      <!-- Tier D: Grammar-in-Action Grid -->
+      <div class="space-y-3">
+        <div class="flex items-center text-secondary-sage text-xs font-bold uppercase tracking-wider">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1.5 text-secondary-sage" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2h5.586a1 1 0 0 1 0.707 0.293l5.414 5.414a1 1 0 0 1 0.293 0.707V19a2 2 0 0 1 -2 2z" />
+          </svg>
+          IN A SENTENCE (GRAMMAR IN ACTION)
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Case Card 1 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              The soothing <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold inline-block">music</span> helped me focus on my studies.
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2.5 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              An abstract artistic concept that cannot be broken down into individual countable units.
+            </div>
+          </div>
+          <!-- Case Card 2 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              Heavy <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold inline-block">rain</span> flooded the streets last night.
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2.5 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              A continuous atmospheric liquid substance that cannot be counted individually.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</LessonLayout>

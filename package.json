@@ -6,12 +6,15 @@
     "node": ">=22.12.0"
   },
   "scripts": {
-    "dev": "astro dev",
+    "predev": "npx -y kill-port 4323",
+    "dev": "astro dev --port 4323",
     "build": "astro build",
-    "preview": "astro preview",
+    "preview": "astro preview --port 4323",
     "astro": "astro"
   },
   "dependencies": {
-    "astro": "^6.4.7"
+    "@tailwindcss/vite": "^4.3.1",
+    "astro": "^6.4.7",
+    "tailwindcss": "^4.3.1"
   }
 }
