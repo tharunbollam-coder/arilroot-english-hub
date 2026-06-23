@@ -1,0 +1,269 @@
+---
+import LessonLayout from '../../layouts/LessonLayout.astro';
+import '../../styles/global.css';
+---
+
+<LessonLayout
+  title="Articles Blueprint"
+  description="Navigate the rules of specification. Learn when to use general markers, vowel sound adjustments, specific pointers, or when to leave articles out completely."
+  category="Parts of Speech"
+  difficulty="Beginner"
+  backUrl="/"
+  backText="Back to Home"
+>
+  <div class="max-w-3xl mx-auto py-12 px-4 space-y-16">
+
+    <!-- 1. THE INDEFINITE ARTICLE 'A' -->
+    <section class="space-y-6" id="section-indefinite-a">
+      <!-- Tier A: Section Title -->
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-full bg-secondary-sage text-surface flex items-center justify-center font-bold text-sm" aria-hidden="true">1</div>
+        <h2 class="font-serif text-2xl font-black text-primary-slate tracking-tight">The Indefinite Article 'A'</h2>
+      </div>
+
+      <!-- Tier B: Definition Box Card - STRICT FULL-WIDTH STACK -->
+      <div class="p-6 bg-surface border border-primary-slate/5 rounded-xl block shadow-2xs">
+        <p class="text-sm md:text-base text-primary-slate leading-relaxed">
+          A general marker placed right before a single, countable item that begins with a standard consonant sound. You use it when you are talking about any random item, rather than a specific one.
+        </p>
+        <span class="mt-4 w-full block bg-badge-bg text-badge-text text-sm font-medium p-3 rounded-lg border border-primary-slate/5 text-center">
+          Used for generic, single items that start with a consonant sound (like b, c, d, m, t).
+        </span>
+      </div>
+
+      <!-- Tier C: Word Examples Matrix -->
+      <div>
+        <h3 class="text-btn-accent text-xs font-bold uppercase tracking-wider mb-3">WORD EXAMPLES</h3>
+        <div class="flex flex-wrap gap-2 bg-surface p-4 rounded-xl border border-primary-slate/5">
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">a bicycle</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">a mango</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">a dog</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">a tree</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">a cousin</span>
+        </div>
+      </div>
+
+      <!-- Tier D: Grammar-in-Action Grid -->
+      <div class="space-y-3">
+        <div class="flex items-center text-secondary-sage text-xs font-bold uppercase tracking-wider">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1.5 text-secondary-sage" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2h5.586a1 1 0 0 1 0.707 0.293l5.414 5.414a1 1 0 0 1 0.293 0.707V19a2 2 0 0 1 -2 2z" />
+          </svg>
+          IN A SENTENCE (GRAMMAR IN ACTION)
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Case Card 1 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              My father bought <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold">a</span> bicycle for my younger brother last week.
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              Refers to any general, unspecified bicycle out there.
+            </div>
+          </div>
+          <!-- Case Card 2 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              We saw <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold">a</span> dog chasing its tail near the neighborhood park.
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              Introduces one random dog that the listener doesn't know yet.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. THE INDEFINITE ARTICLE 'AN' -->
+    <section class="space-y-6" id="section-indefinite-an">
+      <!-- Tier A: Section Title -->
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-full bg-secondary-sage text-surface flex items-center justify-center font-bold text-sm" aria-hidden="true">2</div>
+        <h2 class="font-serif text-2xl font-black text-primary-slate tracking-tight">The Indefinite Article 'An'</h2>
+      </div>
+
+      <!-- Tier B: Definition Box Card - STRICT FULL-WIDTH STACK -->
+      <div class="p-6 bg-surface border border-primary-slate/5 rounded-xl block shadow-2xs">
+        <p class="text-sm md:text-base text-primary-slate leading-relaxed">
+          An identical general marker used for a single, countable item, but it is swapped in only when the following word kicks off with a vowel sound (A, E, I, O, U). This keeps your spoken English smooth.
+        </p>
+        <span class="mt-4 w-full block bg-badge-bg text-badge-text text-sm font-medium p-3 rounded-lg border border-primary-slate/5 text-center">
+          Used for generic, single items that start with a vowel sound or an unpronounced silent letter.
+        </span>
+      </div>
+
+      <!-- Tier C: Word Examples Matrix -->
+      <div>
+        <h3 class="text-btn-accent text-xs font-bold uppercase tracking-wider mb-3">WORD EXAMPLES</h3>
+        <div class="flex flex-wrap gap-2 bg-surface p-4 rounded-xl border border-primary-slate/5">
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">an apple</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">an umbrella</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">an old tree</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">an hour</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">an egg</span>
+        </div>
+      </div>
+
+      <!-- Tier D: Grammar-in-Action Grid -->
+      <div class="space-y-3">
+        <div class="flex items-center text-secondary-sage text-xs font-bold uppercase tracking-wider">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1.5 text-secondary-sage" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2h5.586a1 1 0 0 1 0.707 0.293l5.414 5.414a1 1 0 0 1 0.293 0.707V19a2 2 0 0 1 -2 2z" />
+          </svg>
+          IN A SENTENCE (GRAMMAR IN ACTION)
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Case Card 1 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              She enjoyed eating <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold">an</span> apple right after finishing her lunch.
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              Used because the item starts with a clear vowel sound.
+            </div>
+          </div>
+          <!-- Case Card 2 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              Remember to carry <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold">an</span> umbrella because those gray clouds look heavy.
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              Smoothly bridges the speech connection before the vowel sound.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. THE DEFINITE ARTICLE 'THE' -->
+    <section class="space-y-6" id="section-definite-the">
+      <!-- Tier A: Section Title -->
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-full bg-secondary-sage text-surface flex items-center justify-center font-bold text-sm" aria-hidden="true">3</div>
+        <h2 class="font-serif text-2xl font-black text-primary-slate tracking-tight">The Definite Article 'The'</h2>
+      </div>
+
+      <!-- Tier B: Definition Box Card - STRICT FULL-WIDTH STACK -->
+      <div class="p-6 bg-surface border border-primary-slate/5 rounded-xl block shadow-2xs">
+        <p class="text-sm md:text-base text-primary-slate leading-relaxed">
+          A precise pointer word used for both single and plural items when the person listening to you knows exactly which specific object, person, or location you are talking about. It is also used for things that are completely unique in nature.
+        </p>
+        <span class="mt-4 w-full block bg-badge-bg text-badge-text text-sm font-medium p-3 rounded-lg border border-primary-slate/5 text-center">
+          Points out a highly specific, already mentioned item, or an object that is one-of-a-kind.
+        </span>
+      </div>
+
+      <!-- Tier C: Word Examples Matrix -->
+      <div>
+        <h3 class="text-btn-accent text-xs font-bold uppercase tracking-wider mb-3">WORD EXAMPLES</h3>
+        <div class="flex flex-wrap gap-2 bg-surface p-4 rounded-xl border border-primary-slate/5">
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">the sun</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">the moon</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">the village market</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">the principal</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">the keys</span>
+        </div>
+      </div>
+
+      <!-- Tier D: Grammar-in-Action Grid -->
+      <div class="space-y-3">
+        <div class="flex items-center text-secondary-sage text-xs font-bold uppercase tracking-wider">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1.5 text-secondary-sage" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2h5.586a1 1 0 0 1 0.707 0.293l5.414 5.414a1 1 0 0 1 0.293 0.707V19a2 2 0 0 1 -2 2z" />
+          </svg>
+          IN A SENTENCE (GRAMMAR IN ACTION)
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Case Card 1 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold">The</span> sun rose beautifully behind the distant green hills this morning.
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              Points to a completely unique, single natural object in the sky.
+            </div>
+          </div>
+          <!-- Case Card 2 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              Could you please pass me <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold">the</span> keys lying on the wooden table?
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              Points out specific keys that both the speaker and listener can see.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4. THE ZERO ARTICLE (OMISSION) -->
+    <section class="space-y-6" id="section-zero-article">
+      <!-- Tier A: Section Title -->
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-full bg-secondary-sage text-surface flex items-center justify-center font-bold text-sm" aria-hidden="true">4</div>
+        <h2 class="font-serif text-2xl font-black text-primary-slate tracking-tight">The Zero Article (Omission)</h2>
+      </div>
+
+      <!-- Tier B: Definition Box Card - STRICT FULL-WIDTH STACK -->
+      <div class="p-6 bg-surface border border-primary-slate/5 rounded-xl block shadow-2xs">
+        <p class="text-sm md:text-base text-primary-slate leading-relaxed">
+          The rule of using absolutely no article at all. This happens naturally when you talk about plural items as a general group, continuous substances, or abstract life values.
+        </p>
+        <span class="mt-4 w-full block bg-badge-bg text-badge-text text-sm font-medium p-3 rounded-lg border border-primary-slate/5 text-center">
+          Completely omitted when speaking about general plurals, languages, sports, or broad untamed concepts.
+        </span>
+      </div>
+
+      <!-- Tier C: Word Examples Matrix -->
+      <div>
+        <h3 class="text-btn-accent text-xs font-bold uppercase tracking-wider mb-3">WORD EXAMPLES</h3>
+        <div class="flex flex-wrap gap-2 bg-surface p-4 rounded-xl border border-primary-slate/5">
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">children</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">cricket</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">honesty</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">water</span>
+          <span class="bg-badge-bg text-badge-text text-xs font-semibold px-3 py-1 rounded-full border border-primary-slate/5">milk</span>
+        </div>
+      </div>
+
+      <!-- Tier D: Grammar-in-Action Grid -->
+      <div class="space-y-3">
+        <div class="flex items-center text-secondary-sage text-xs font-bold uppercase tracking-wider">
+          <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-1.5 text-secondary-sage" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+            <path stroke-linecap="round" stroke-linejoin="round" d="M9 12h6m-6 4h6m2 5H7a2 2 0 0 1 -2 -2V5a2 2 0 0 1 2 -2h5.586a1 1 0 0 1 0.707 0.293l5.414 5.414a1 1 0 0 1 0.293 0.707V19a2 2 0 0 1 -2 2z" />
+          </svg>
+          IN A SENTENCE (GRAMMAR IN ACTION)
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+          <!-- Case Card 1 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold">Children</span> love playing outside in the dirt on warm summer evenings.
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              No article is used because we are talking about kids in general across the world.
+            </div>
+          </div>
+          <!-- Case Card 2 -->
+          <div class="bg-surface p-5 border border-primary-slate/5 rounded-xl shadow-2xs flex flex-col justify-between">
+            <div class="text-sm md:text-base text-primary-slate leading-relaxed pb-4">
+              Grandmother always reminds us that <span class="text-btn-accent bg-btn-accent/5 px-1.5 py-0.5 rounded border border-btn-accent/10 font-bold">honesty</span> is the absolute best path in life.
+            </div>
+            <div class="border-t border-primary-slate/5 pt-2 text-xs text-secondary-sage flex items-center gap-1.5">
+              <span class="w-1.5 h-1.5 rounded-full bg-btn-accent" aria-hidden="true"></span>
+              Omitted entirely because it is an abstract concept used in a general statement.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </div>
+</LessonLayout>
