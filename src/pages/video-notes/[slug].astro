@@ -1,0 +1,228 @@
+---
+import '../../styles/global.css';
+import { getCollection } from 'astro:content';
+
+export async function getStaticPaths() {
+  const notes = await getCollection('videoNotes');
+
+  return notes.map((entry) => ({
+    params: { slug: entry.id },
+    props: { entry },
+  }));
+}
+
+const { entry } = Astro.props;
+const { data } = entry;
+
+const formatDate = (date: Date) =>
+  new Intl.DateTimeFormat('en', {
+    month: 'long',
+    day: 'numeric',
+    year: 'numeric',
+  }).format(date);
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{data.title} - Video Notes - Arilroot English</title>
+    <meta name="description" content={data.description} />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body class="bg-canvas text-primary-slate font-sans antialiased selection:bg-btn-accent/20 selection:text-btn-accent-hover">
+    <header class="sticky top-0 z-50 border-b border-primary-slate/5 bg-surface/90 backdrop-blur-md">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+        <a href="/" class="flex items-center text-lg tracking-tight text-primary-slate transition-opacity hover:opacity-90 md:text-xl">
+          <span class="font-medium">Arilroot</span>
+          <span class="ml-1 font-bold">English</span>
+          <span class="ml-0.5 font-extrabold text-btn-accent">.</span>
+        </a>
+        <nav class="flex items-center gap-6 md:gap-8" aria-label="Main Navigation">
+          <a href="/" class="rounded px-1 text-sm font-semibold text-secondary-sage transition-colors hover:text-primary-slate focus:outline-none focus-visible:ring-2 focus-visible:ring-btn-accent">Home</a>
+          <a href="/video-notes" class="rounded px-1 text-sm font-semibold text-primary-slate transition-colors hover:text-btn-accent focus:outline-none focus-visible:ring-2 focus-visible:ring-btn-accent">Video Notes</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="mx-auto max-w-5xl px-6 pb-10 pt-8 md:pb-14 md:pt-12" aria-labelledby="episode-title">
+        <a href="/video-notes" class="mb-6 inline-flex items-center text-xs font-extrabold uppercase tracking-widest text-secondary-sage transition-colors hover:text-btn-accent">
+          Back to Video Notes
+        </a>
+
+        <div class="mx-auto aspect-video w-full overflow-hidden rounded-lg border border-primary-slate/5 bg-primary-slate shadow-xs">
+          <iframe
+            class="h-full w-full"
+            src={`https://www.youtube.com/embed/${data.youtubeId}`}
+            title={`${data.title} video`}
+            loading="lazy"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allowfullscreen
+          ></iframe>
+        </div>
+
+        <div class="mx-auto mt-8 max-w-3xl text-center">
+          <div class="flex flex-wrap items-center justify-center gap-2">
+            <span class="rounded-full bg-badge-bg px-3 py-1 text-[11px] font-extrabold uppercase tracking-widest text-badge-text">
+              Episode {data.episode}
+            </span>
+            <span class="rounded-full bg-btn-accent/10 px-3 py-1 text-[11px] font-extrabold uppercase tracking-widest text-btn-accent">
+              {data.topic}
+            </span>
+            <span class="rounded-full border border-primary-slate/10 px-3 py-1 text-[11px] font-bold text-secondary-sage">
+              {data.duration}
+            </span>
+            <span class="rounded-full bg-badge-bg px-3 py-1 text-[11px] font-extrabold uppercase tracking-widest text-badge-text">
+              {data.levelBadge}
+            </span>
+          </div>
+          <h1 id="episode-title" class="mt-5 font-serif text-4xl font-bold leading-tight text-primary-slate md:text-6xl">
+            {data.title}
+          </h1>
+          <p class="mt-4 text-sm font-semibold uppercase tracking-widest text-secondary-sage">
+            Published {formatDate(data.pubDate)}
+          </p>
+        </div>
+      </section>
+
+      <div class="mx-auto max-w-5xl space-y-8 px-6 pb-20">
+        <section class="rounded-lg border border-primary-slate/5 bg-surface p-6 md:p-8" aria-labelledby="overview-title">
+          <p class="text-xs font-extrabold uppercase tracking-widest text-secondary-sage">Episode Overview</p>
+          <h2 id="overview-title" class="mt-2 font-serif text-3xl font-bold text-primary-slate md:text-4xl">{data.topic}</h2>
+          <p class="mt-4 text-lg leading-relaxed text-secondary-sage md:text-xl">
+            {data.overviewText}
+          </p>
+        </section>
+
+        <section class="rounded-lg border border-primary-slate/5 bg-surface p-6 md:p-8" aria-labelledby="hosts-title">
+          <div class="flex flex-col gap-6 md:flex-row md:items-end md:justify-between">
+            <div>
+              <p class="text-xs font-extrabold uppercase tracking-widest text-secondary-sage">Meet the Hosts</p>
+              <h2 id="hosts-title" class="mt-2 font-serif text-3xl font-bold text-primary-slate md:text-4xl">Leela and Bunny</h2>
+            </div>
+          </div>
+          <div class="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
+            <div class="flex gap-4 rounded-lg border border-primary-slate/5 bg-canvas p-4">
+              <div class="flex h-20 w-20 shrink-0 items-center justify-center rounded-lg bg-btn-accent/10 text-2xl font-extrabold text-btn-accent">
+                L
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-primary-slate">Leela</h3>
+                <p class="mt-1 text-sm leading-relaxed text-secondary-sage">
+                  Leela guides each lesson with patient explanations, practical examples, and calm speaking rhythm.
+                </p>
+              </div>
+            </div>
+            <div class="flex gap-4 rounded-lg border border-primary-slate/5 bg-canvas p-4">
+              <div class="flex h-20 w-20 shrink-0 items-center justify-center rounded-lg bg-btn-accent/10 text-2xl font-extrabold text-btn-accent">
+                B
+              </div>
+              <div>
+                <h3 class="text-lg font-bold text-primary-slate">Bunny</h3>
+                <p class="mt-1 text-sm leading-relaxed text-secondary-sage">
+                  Bunny asks beginner-friendly questions so every learner can follow the conversation with confidence.
+                </p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="rounded-lg border border-primary-slate/5 bg-surface p-6 md:p-8" aria-labelledby="goals-title">
+          <p class="text-xs font-extrabold uppercase tracking-widest text-secondary-sage">What You Will Learn</p>
+          <h2 id="goals-title" class="mt-2 font-serif text-3xl font-bold text-primary-slate md:text-4xl">Lesson checklist</h2>
+          <ul class="mt-6 grid grid-cols-1 gap-3 md:grid-cols-2">
+            {data.learningGoals.map((goal) => (
+              <li class="flex gap-3 rounded-lg bg-canvas p-4 text-sm font-medium leading-relaxed text-primary-slate">
+                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-btn-accent text-xs font-extrabold text-surface">
+                  &#10003;
+                </span>
+                <span>{goal}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+
+        <section class="rounded-lg border border-primary-slate/5 bg-surface p-6 md:p-8" aria-labelledby="vocabulary-title">
+          <p class="text-xs font-extrabold uppercase tracking-widest text-secondary-sage">Key Vocabulary</p>
+          <h2 id="vocabulary-title" class="mt-2 font-serif text-3xl font-bold text-primary-slate md:text-4xl">Words to carry forward</h2>
+          <div class="mt-6 grid grid-cols-1 gap-4 md:grid-cols-2">
+            {data.vocabulary.map((item) => (
+              <article class="rounded-lg border border-primary-slate/5 bg-canvas p-5">
+                <h3 class="text-2xl font-extrabold leading-tight text-primary-slate">{item.word}</h3>
+                <p class="mt-3 text-base leading-relaxed text-primary-slate">
+                  {item.meaning}
+                </p>
+                <p class="mt-4 border-l-4 border-btn-accent/40 pl-4 text-sm font-medium leading-relaxed text-secondary-sage">
+                  {item.example}
+                </p>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section class="rounded-lg border border-primary-slate/5 bg-surface p-6 md:p-8" aria-labelledby="sentences-title">
+          <p class="text-xs font-extrabold uppercase tracking-widest text-secondary-sage">Key Sentences</p>
+          <h2 id="sentences-title" class="mt-2 font-serif text-3xl font-bold text-primary-slate md:text-4xl">Phrases you can use today</h2>
+          <div class="mt-6 space-y-4">
+            {data.keySentences.map((sentence) => (
+              <article class="rounded-lg border border-primary-slate/5 bg-canvas p-5 md:p-6">
+                <h3 class="font-serif text-2xl font-bold leading-snug text-primary-slate md:text-3xl">{sentence.phrase}</h3>
+                <p class="mt-3 text-base leading-relaxed text-secondary-sage">
+                  {sentence.context}
+                </p>
+                <p class="mt-4 rounded-md bg-surface px-4 py-3 text-sm font-semibold leading-relaxed text-primary-slate md:text-base">
+                  {sentence.example}
+                </p>
+              </article>
+            ))}
+          </div>
+        </section>
+
+        <section class="rounded-lg border border-primary-slate/5 bg-surface p-6 md:p-8" aria-labelledby="transcript-title">
+          <p class="text-xs font-extrabold uppercase tracking-widest text-secondary-sage">Full Episode Conversation</p>
+          <h2 id="transcript-title" class="mt-2 font-serif text-3xl font-bold text-primary-slate md:text-4xl">Transcript</h2>
+          <div class="mt-6 space-y-4">
+            {data.transcript.map((line) => {
+              const isLeela = line.speaker.toLowerCase() === 'leela';
+
+              return (
+                <div class={`flex ${isLeela ? 'justify-start' : 'justify-end'}`}>
+                  <div class={`max-w-[86%] rounded-lg border p-4 md:max-w-[72%] ${isLeela ? 'border-primary-slate/5 bg-canvas text-left' : 'border-btn-accent/20 bg-btn-accent/10 text-left'}`}>
+                    <p class={`text-xs font-extrabold uppercase tracking-widest ${isLeela ? 'text-secondary-sage' : 'text-btn-accent'}`}>
+                      {line.speaker}
+                    </p>
+                    <p class="mt-2 text-sm leading-relaxed text-primary-slate md:text-base">
+                      {line.text}
+                    </p>
+                  </div>
+                </div>
+              );
+            })}
+          </div>
+        </section>
+
+        <section class="rounded-lg border border-btn-accent/20 bg-btn-accent/10 p-6 md:p-8" aria-labelledby="tip-title">
+          <p class="text-xs font-extrabold uppercase tracking-widest text-btn-accent">Quick Tip of the Episode</p>
+          <h2 id="tip-title" class="mt-2 font-serif text-3xl font-bold text-primary-slate md:text-4xl">Remember this</h2>
+          <p class="mt-4 text-lg leading-relaxed text-primary-slate">
+            {data.quickTip}
+          </p>
+        </section>
+      </div>
+    </main>
+
+    <footer class="border-t border-primary-slate/5 bg-surface py-8 text-center">
+      <div class="mx-auto max-w-5xl px-6 text-xs text-secondary-sage">
+        &copy; {new Date().getFullYear()} Arilroot English. Built for calm, reusable study.
+      </div>
+    </footer>
+  </body>
+</html>

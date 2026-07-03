@@ -1,0 +1,116 @@
+---
+import '../../styles/global.css';
+import { getCollection } from 'astro:content';
+
+const notes = (await getCollection('videoNotes')).sort(
+  (a, b) => b.data.episode - a.data.episode,
+);
+
+const formatDate = (date: Date) =>
+  new Intl.DateTimeFormat('en', {
+    month: 'long',
+    day: 'numeric',
+    year: 'numeric',
+  }).format(date);
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" href="/favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="generator" content={Astro.generator} />
+    <title>Video Notes - Arilroot English</title>
+    <meta name="description" content="Study reusable companion notes for Arilroot English video lessons, including vocabulary, key sentences, transcripts, and quick tips." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  </head>
+  <body class="bg-canvas text-primary-slate font-sans antialiased selection:bg-btn-accent/20 selection:text-btn-accent-hover">
+    <header class="sticky top-0 z-50 border-b border-primary-slate/5 bg-surface/90 backdrop-blur-md">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
+        <a href="/" class="flex items-center text-lg tracking-tight text-primary-slate transition-opacity hover:opacity-90 md:text-xl">
+          <span class="font-medium">Arilroot</span>
+          <span class="ml-1 font-bold">English</span>
+          <span class="ml-0.5 font-extrabold text-btn-accent">.</span>
+        </a>
+        <nav class="flex items-center gap-6 md:gap-8" aria-label="Main Navigation">
+          <a href="/" class="rounded px-1 text-sm font-semibold text-secondary-sage transition-colors hover:text-primary-slate focus:outline-none focus-visible:ring-2 focus-visible:ring-btn-accent">Home</a>
+          <a href="/video-notes" class="rounded px-1 text-sm font-semibold text-primary-slate transition-colors hover:text-btn-accent focus:outline-none focus-visible:ring-2 focus-visible:ring-btn-accent">Video Notes</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="mx-auto max-w-6xl px-6 py-14 md:py-20" aria-labelledby="video-notes-title">
+        <div class="max-w-3xl">
+          <span class="inline-flex rounded-full border border-primary-slate/5 bg-badge-bg px-4 py-1.5 text-xs font-extrabold uppercase tracking-widest text-badge-text">
+            Study Library
+          </span>
+          <h1 id="video-notes-title" class="mt-5 font-serif text-5xl font-bold leading-tight text-primary-slate md:text-6xl">
+            Video Notes
+          </h1>
+          <p class="mt-4 max-w-2xl text-base leading-relaxed text-secondary-sage md:text-lg">
+            Revisit every episode with organized vocabulary, practical phrases, full transcripts, and one clear takeaway for steady English practice.
+          </p>
+        </div>
+
+        {
+          notes.length > 0 ? (
+            <div class="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
+              {notes.map((note) => (
+                <article class="group flex h-full flex-col rounded-lg border border-primary-slate/5 bg-surface p-6 shadow-2xs transition duration-300 hover:-translate-y-1 hover:border-btn-accent/30 hover:shadow-xs">
+                  <div class="flex flex-wrap items-center gap-2">
+                    <span class="rounded-full bg-badge-bg px-3 py-1 text-[11px] font-extrabold uppercase tracking-widest text-badge-text">
+                      Episode {note.data.episode}
+                    </span>
+                    <span class="rounded-full bg-btn-accent/10 px-3 py-1 text-[11px] font-extrabold uppercase tracking-widest text-btn-accent">
+                      {note.data.topic}
+                    </span>
+                    <span class="rounded-full border border-primary-slate/10 px-3 py-1 text-[11px] font-bold text-secondary-sage">
+                      {note.data.duration}
+                    </span>
+                  </div>
+
+                  <h2 class="mt-5 font-serif text-3xl font-bold leading-tight text-primary-slate transition-colors group-hover:text-btn-accent">
+                    <a href={`/video-notes/${note.id}`}>{note.data.title}</a>
+                  </h2>
+                  <p class="mt-3 line-clamp-3 text-sm leading-relaxed text-secondary-sage">
+                    {note.data.description}
+                  </p>
+
+                  <div class="mt-auto pt-6">
+                    <p class="mb-4 text-xs font-semibold uppercase tracking-widest text-secondary-sage">
+                      Published {formatDate(note.data.pubDate)}
+                    </p>
+                    <a
+                      href={`/video-notes/${note.id}`}
+                      class="inline-flex w-full items-center justify-center rounded-full bg-btn-accent px-5 py-3 text-sm font-bold text-surface transition-colors hover:bg-btn-accent-hover focus:outline-none focus-visible:ring-2 focus-visible:ring-btn-accent focus-visible:ring-offset-2"
+                    >
+                      Open Notes
+                    </a>
+                  </div>
+                </article>
+              ))}
+            </div>
+          ) : (
+            <div class="mt-12 rounded-lg border border-primary-slate/5 bg-surface p-8 text-center">
+              <h2 class="font-serif text-3xl font-bold text-primary-slate">No video notes yet</h2>
+              <p class="mx-auto mt-3 max-w-xl text-sm leading-relaxed text-secondary-sage">
+                Add a markdown file to the video notes collection and it will appear here automatically.
+              </p>
+            </div>
+          )
+        }
+      </section>
+    </main>
+
+    <footer class="border-t border-primary-slate/5 bg-surface py-8 text-center">
+      <div class="mx-auto max-w-6xl px-6 text-xs text-secondary-sage">
+        &copy; {new Date().getFullYear()} Arilroot English. Built for calm, reusable study.
+      </div>
+    </footer>
+  </body>
+</html>
