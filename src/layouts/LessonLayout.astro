@@ -27,27 +27,27 @@ const { title, description, category, difficulty, backUrl, backText } = Astro.pr
     <!-- Google Fonts Preconnect and Load -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700;8..60,800&display=swap" rel="stylesheet" />
   </head>
   <body class="bg-canvas text-primary-slate font-sans antialiased selection:bg-btn-accent/20 selection:text-btn-accent-hover">
     <!-- Navigation Bar -->
-    <header class="bg-surface/80 backdrop-blur-md sticky top-0 z-50 border-b border-primary-slate/5 transition-all duration-300">
-      <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
-        <a href="/" class="flex items-center text-lg md:text-xl tracking-tight text-primary-slate hover:opacity-90 transition-opacity">
-          <span class="font-medium">Arilroot</span>
-          <span class="font-bold ml-1">English</span>
+    <header class="bg-surface/90 backdrop-blur-xl sticky top-0 z-50 border-b border-primary-slate/10 transition-all duration-300">
+      <div class="max-w-6xl mx-auto px-5 md:px-6 py-3.5 flex items-center justify-between">
+        <a href="/" class="flex items-center text-lg md:text-xl tracking-normal text-primary-slate hover:text-btn-accent transition-colors rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-btn-accent">
+          <span class="font-semibold">Arilroot</span>
+          <span class="font-extrabold ml-1">English</span>
           <span class="text-btn-accent font-extrabold ml-0.5">.</span>
         </a>
         <nav class="flex items-center gap-6 md:gap-8" aria-label="Main Navigation">
-          <a href="/" class="text-sm font-semibold text-primary-slate hover:text-btn-accent transition-colors">Home</a>
-          <a href="/video-notes" class="text-sm font-semibold text-secondary-sage hover:text-primary-slate transition-colors">Video Notes</a>
+          <a href="/" class="text-sm font-semibold text-primary-slate hover:text-btn-accent transition-colors rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-btn-accent">Home</a>
+          <a href="/video-notes" class="text-sm font-semibold text-secondary-sage hover:text-btn-accent transition-colors rounded-md focus:outline-none focus-visible:ring-2 focus-visible:ring-btn-accent">Video Notes</a>
         </nav>
       </div>
     </header>
 
-    <main class="py-8">
+    <main class="py-8 md:py-10">
       <!-- Breadcrumb and Hero Context Block -->
-      <div class="max-w-3xl mx-auto px-6 mb-4">
+      <div class="max-w-3xl mx-auto px-5 md:px-6 mb-4">
         <a href={backUrl} class="inline-flex items-center text-xs font-bold uppercase tracking-wider text-secondary-sage hover:text-btn-accent transition-colors group mb-6">
           <svg xmlns="http://www.w3.org/2000/svg" class="h-4 w-4 mr-2 transform group-hover:-translate-x-1 transition-transform" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2.5">
             <path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7" />
@@ -56,17 +56,17 @@ const { title, description, category, difficulty, backUrl, backText } = Astro.pr
         </a>
         
         <div class="flex items-center gap-2.5">
-          <span class="bg-badge-bg text-badge-text text-[10px] font-extrabold uppercase tracking-widest px-2.5 py-1 rounded border border-primary-slate/5">{category}</span>
-          <span class="bg-btn-accent/10 text-btn-accent text-[10px] font-extrabold uppercase tracking-widest px-2.5 py-1 rounded border border-btn-accent/10">{difficulty}</span>
+          <span class="bg-badge-bg text-badge-text text-[10px] font-extrabold uppercase tracking-widest px-2.5 py-1 rounded-md border border-primary-slate/10">{category}</span>
+          <span class="bg-btn-accent/10 text-btn-accent text-[10px] font-extrabold uppercase tracking-widest px-2.5 py-1 rounded-md border border-btn-accent/15">{difficulty}</span>
         </div>
 
-        <h1 class="font-serif text-4xl md:text-5xl font-bold text-primary-slate mt-4 leading-tight">
+        <h1 class="font-serif text-4xl md:text-5xl font-bold text-primary-slate mt-4 leading-[1.08]">
           {title}
         </h1>
-        <p class="text-secondary-sage text-base md:text-lg mt-3 leading-relaxed max-w-2xl">
+        <p class="text-secondary-sage text-base md:text-lg mt-3 leading-8 max-w-2xl">
           {description}
         </p>
-        <div class="border-b border-primary-slate/5 pt-8"></div>
+        <div class="border-b border-primary-slate/10 pt-8"></div>
       </div>
 
       <!-- Core Slot -->
@@ -74,8 +74,8 @@ const { title, description, category, difficulty, backUrl, backText } = Astro.pr
     </main>
 
     <!-- Footer -->
-    <footer class="w-full bg-surface py-8 border-t border-primary-slate/5 text-center mt-12">
-      <div class="max-w-3xl mx-auto px-6 text-xs text-secondary-sage">
+    <footer class="w-full bg-surface/90 py-8 border-t border-primary-slate/10 text-center mt-12">
+      <div class="max-w-3xl mx-auto px-6 text-xs font-medium text-secondary-sage">
         &copy; {new Date().getFullYear()} Arilroot English. Built for maximum readability and visual structure.
       </div>
     </footer>

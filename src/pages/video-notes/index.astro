@@ -26,33 +26,33 @@ const formatDate = (date: Date) =>
     <meta name="description" content="Study reusable companion notes for Arilroot English video lessons, including vocabulary, key sentences, transcripts, and quick tips." />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700;8..60,800&display=swap" rel="stylesheet" />
   </head>
   <body class="bg-canvas text-primary-slate font-sans antialiased selection:bg-btn-accent/20 selection:text-btn-accent-hover">
-    <header class="sticky top-0 z-50 border-b border-primary-slate/5 bg-surface/90 backdrop-blur-md">
-      <div class="mx-auto flex max-w-6xl items-center justify-between px-6 py-4">
-        <a href="/" class="flex items-center text-lg tracking-tight text-primary-slate transition-opacity hover:opacity-90 md:text-xl">
-          <span class="font-medium">Arilroot</span>
-          <span class="ml-1 font-bold">English</span>
+    <header class="sticky top-0 z-50 border-b border-primary-slate/10 bg-surface/90 backdrop-blur-xl">
+      <div class="mx-auto flex max-w-6xl items-center justify-between px-5 py-3.5 md:px-6">
+        <a href="/" class="flex items-center rounded-md text-lg tracking-normal text-primary-slate transition-colors hover:text-btn-accent focus:outline-none focus-visible:ring-2 focus-visible:ring-btn-accent md:text-xl">
+          <span class="font-semibold">Arilroot</span>
+          <span class="ml-1 font-extrabold">English</span>
           <span class="ml-0.5 font-extrabold text-btn-accent">.</span>
         </a>
         <nav class="flex items-center gap-6 md:gap-8" aria-label="Main Navigation">
-          <a href="/" class="rounded px-1 text-sm font-semibold text-secondary-sage transition-colors hover:text-primary-slate focus:outline-none focus-visible:ring-2 focus-visible:ring-btn-accent">Home</a>
-          <a href="/video-notes" class="rounded px-1 text-sm font-semibold text-primary-slate transition-colors hover:text-btn-accent focus:outline-none focus-visible:ring-2 focus-visible:ring-btn-accent">Video Notes</a>
+          <a href="/" class="rounded-md text-sm font-semibold text-secondary-sage transition-colors hover:text-btn-accent focus:outline-none focus-visible:ring-2 focus-visible:ring-btn-accent">Home</a>
+          <a href="/video-notes" class="rounded-md text-sm font-semibold text-primary-slate transition-colors hover:text-btn-accent focus:outline-none focus-visible:ring-2 focus-visible:ring-btn-accent">Video Notes</a>
         </nav>
       </div>
     </header>
 
     <main>
-      <section class="mx-auto max-w-6xl px-6 py-14 md:py-20" aria-labelledby="video-notes-title">
+      <section class="mx-auto max-w-6xl px-5 py-14 md:px-6 md:py-20" aria-labelledby="video-notes-title">
         <div class="max-w-3xl">
-          <span class="inline-flex rounded-full border border-primary-slate/5 bg-badge-bg px-4 py-1.5 text-xs font-extrabold uppercase tracking-widest text-badge-text">
+          <span class="inline-flex rounded-full border border-primary-slate/10 bg-badge-bg px-4 py-1.5 text-xs font-extrabold uppercase tracking-widest text-badge-text">
             Study Library
           </span>
-          <h1 id="video-notes-title" class="mt-5 font-serif text-5xl font-bold leading-tight text-primary-slate md:text-6xl">
+          <h1 id="video-notes-title" class="mt-5 font-serif text-5xl font-bold leading-[1.08] text-primary-slate md:text-6xl">
             Video Notes
           </h1>
-          <p class="mt-4 max-w-2xl text-base leading-relaxed text-secondary-sage md:text-lg">
+          <p class="mt-4 max-w-2xl text-base leading-8 text-secondary-sage md:text-lg">
             Revisit every episode with organized vocabulary, practical phrases, full transcripts, and one clear takeaway for steady English practice.
           </p>
         </div>
@@ -61,7 +61,7 @@ const formatDate = (date: Date) =>
           notes.length > 0 ? (
             <div class="mt-12 grid grid-cols-1 gap-6 md:grid-cols-2 lg:grid-cols-3">
               {notes.map((note) => (
-                <article class="group flex h-full flex-col rounded-lg border border-primary-slate/5 bg-surface p-6 shadow-2xs transition duration-300 hover:-translate-y-1 hover:border-btn-accent/30 hover:shadow-xs">
+                <article class="group flex h-full flex-col rounded-lg border border-primary-slate/10 bg-surface p-6 shadow-2xs transition duration-300 hover:-translate-y-1 hover:border-btn-accent/30 hover:shadow-xs">
                   <div class="flex flex-wrap items-center gap-2">
                     <span class="rounded-full bg-badge-bg px-3 py-1 text-[11px] font-extrabold uppercase tracking-widest text-badge-text">
                       Episode {note.data.episode}
@@ -74,10 +74,10 @@ const formatDate = (date: Date) =>
                     </span>
                   </div>
 
-                  <h2 class="mt-5 font-serif text-3xl font-bold leading-tight text-primary-slate transition-colors group-hover:text-btn-accent">
+                  <h2 class="mt-5 font-serif text-3xl font-bold leading-[1.12] text-primary-slate transition-colors group-hover:text-btn-accent">
                     <a href={`/video-notes/${note.id}`}>{note.data.title}</a>
                   </h2>
-                  <p class="mt-3 line-clamp-3 text-sm leading-relaxed text-secondary-sage">
+                  <p class="mt-3 line-clamp-3 text-sm leading-7 text-secondary-sage">
                     {note.data.description}
                   </p>
 
@@ -96,9 +96,9 @@ const formatDate = (date: Date) =>
               ))}
             </div>
           ) : (
-            <div class="mt-12 rounded-lg border border-primary-slate/5 bg-surface p-8 text-center">
+            <div class="mt-12 rounded-lg border border-primary-slate/10 bg-surface p-8 text-center">
               <h2 class="font-serif text-3xl font-bold text-primary-slate">No video notes yet</h2>
-              <p class="mx-auto mt-3 max-w-xl text-sm leading-relaxed text-secondary-sage">
+              <p class="mx-auto mt-3 max-w-xl text-sm leading-7 text-secondary-sage">
                 Add a markdown file to the video notes collection and it will appear here automatically.
               </p>
             </div>
@@ -107,8 +107,8 @@ const formatDate = (date: Date) =>
       </section>
     </main>
 
-    <footer class="border-t border-primary-slate/5 bg-surface py-8 text-center">
-      <div class="mx-auto max-w-6xl px-6 text-xs text-secondary-sage">
+    <footer class="border-t border-primary-slate/10 bg-surface/90 py-8 text-center">
+      <div class="mx-auto max-w-6xl px-6 text-xs font-medium text-secondary-sage">
         &copy; {new Date().getFullYear()} Arilroot English. Built for calm, reusable study.
       </div>
     </footer>

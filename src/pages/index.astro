@@ -15,36 +15,36 @@ import '../styles/global.css';
     <title>Arilroot English — Premium English Learning Hub</title>
     <meta name="description" content="Master English structure with premium, studious guides. Read side-by-side correct usage comparisons, take interactive retention checks, and read comprehensive YouTube companion notes." />
     
-    <!-- Google Fonts Preconnect and Load (Outfit & Instrument Serif) -->
+    <!-- Google Fonts Preconnect and Load -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Outfit:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700;14..32,800&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700;8..60,800&display=swap" rel="stylesheet" />
   </head>
   <body class="bg-canvas text-primary-slate font-sans antialiased selection:bg-btn-accent/20 selection:text-btn-accent-hover">
     
     <!-- 1. THE NAVIGATION BAR -->
-    <header class="bg-surface/80 backdrop-blur-md sticky top-0 z-50 border-b border-primary-slate/5 transition-all duration-300">
-      <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+    <header class="bg-surface/90 backdrop-blur-xl sticky top-0 z-50 border-b border-primary-slate/10 transition-all duration-300">
+      <div class="max-w-6xl mx-auto px-5 md:px-6 py-3.5 flex items-center justify-between">
         <!-- Left Side: Brand Identifier -->
-        <a href="/" class="flex items-center text-lg md:text-xl tracking-tight text-primary-slate focus:outline-none focus-visible:ring-2 focus-visible:ring-btn-accent rounded-lg px-2 py-1 -ml-2 hover:opacity-90 transition-opacity" id="brand-logo">
-          <span class="font-medium">Arilroot</span>
-          <span class="font-bold ml-1 text-primary-slate">English</span>
+        <a href="/" class="flex items-center text-lg md:text-xl tracking-normal text-primary-slate focus:outline-none focus-visible:ring-2 focus-visible:ring-btn-accent rounded-md hover:text-btn-accent transition-colors" id="brand-logo">
+          <span class="font-semibold">Arilroot</span>
+          <span class="font-extrabold ml-1 text-primary-slate">English</span>
           <span class="text-btn-accent font-extrabold ml-0.5">.</span>
         </a>
 
         <!-- Right Side: Navigation Links (Exactly 2 links) -->
         <nav class="flex items-center gap-6 md:gap-8" aria-label="Main Navigation">
-          <a href="/" class="text-sm font-semibold text-primary-slate hover:text-btn-accent transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-btn-accent rounded px-1" id="nav-link-home">Home</a>
-          <a href="/video-notes" class="text-sm font-semibold text-secondary-sage hover:text-primary-slate transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-btn-accent rounded px-1" id="nav-link-youtube">Video Notes</a>
+          <a href="/" class="text-sm font-semibold text-primary-slate hover:text-btn-accent transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-btn-accent rounded-md" id="nav-link-home">Home</a>
+          <a href="/video-notes" class="text-sm font-semibold text-secondary-sage hover:text-btn-accent transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-btn-accent rounded-md" id="nav-link-youtube">Video Notes</a>
         </nav>
       </div>
     </header>
 
     <main>
       <!-- 2. THE PREMIUM HERO MATRIX -->
-      <section class="max-w-[720px] mx-auto text-center pt-20 pb-16 px-4 space-y-6" aria-labelledby="hero-title">
+      <section class="max-w-[760px] mx-auto text-center pt-20 pb-16 md:pt-24 md:pb-20 px-5 space-y-6" aria-labelledby="hero-title">
         <!-- Element A: Context Badge -->
-        <div class="inline-flex items-center justify-center bg-badge-bg text-badge-text px-4 py-1.5 rounded-full text-[11px] md:text-xs font-bold tracking-widest uppercase shadow-2xs border border-primary-slate/5" id="context-badge">
+        <div class="inline-flex items-center justify-center bg-badge-bg text-badge-text px-4 py-1.5 rounded-full text-[11px] md:text-xs font-bold tracking-widest uppercase shadow-2xs border border-primary-slate/10" id="context-badge">
           <span class="relative flex h-2.5 w-2.5 mr-2">
             <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-btn-accent opacity-75"></span>
             <span class="relative inline-flex rounded-full h-2.5 w-2.5 bg-btn-accent"></span>
@@ -53,28 +53,28 @@ import '../styles/global.css';
         </div>
 
         <!-- Element B: Main Core Title Header -->
-        <h1 id="hero-title" class="text-4xl md:text-5xl lg:text-6xl font-extrabold tracking-tight text-primary-slate leading-tight md:leading-[1.1]">
+        <h1 id="hero-title" class="font-serif text-4xl md:text-5xl lg:text-6xl font-bold tracking-normal text-primary-slate leading-[1.08]">
           Master English structure with premium, studious guides.
         </h1>
 
         <!-- Element C: The Explanatory Paragraph -->
-        <p class="text-secondary-sage max-w-[620px] mx-auto text-base md:text-lg leading-relaxed font-normal">
+        <p class="text-secondary-sage max-w-[640px] mx-auto text-base md:text-lg leading-8 font-normal">
           Skip the fluff. Read side-by-side correct usage comparisons, take interactive retention checks, and read comprehensive companion notes to our YouTube lessons.
         </p>
 
         <!-- Element D: The Dual Action Hub -->
         <div class="flex flex-col sm:flex-row items-center justify-center gap-4 pt-4">
-          <a href="#parts-of-speech" class="w-full sm:w-auto text-center bg-primary-slate text-surface px-6 py-3 rounded-full text-sm font-bold tracking-tight hover:opacity-90 transition-all shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-btn-accent focus-visible:ring-offset-2" id="cta-explore">
+          <a href="#parts-of-speech" class="w-full sm:w-auto text-center bg-primary-slate text-surface px-6 py-3 rounded-full text-sm font-bold tracking-normal hover:bg-btn-accent transition-all shadow-sm focus:outline-none focus-visible:ring-2 focus-visible:ring-btn-accent focus-visible:ring-offset-2" id="cta-explore">
             Explore Grammar Core
           </a>
-          <a href="/video-notes" class="w-full sm:w-auto text-center bg-surface text-primary-slate border border-primary-slate/10 px-6 py-3 rounded-full text-sm font-bold tracking-tight hover:bg-canvas transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-btn-accent focus-visible:ring-offset-2" id="cta-watch">
+          <a href="/video-notes" class="w-full sm:w-auto text-center bg-surface text-primary-slate border border-primary-slate/10 px-6 py-3 rounded-full text-sm font-bold tracking-normal hover:border-btn-accent/30 hover:text-btn-accent transition-all focus:outline-none focus-visible:ring-2 focus-visible:ring-btn-accent focus-visible:ring-offset-2" id="cta-watch">
             Watch Video Notes
           </a>
         </div>
       </section>
 
       <!-- 3. SECTION A: THE PARTS OF SPEECH MATRIX -->
-      <section id="parts-of-speech" class="w-full bg-canvas pt-16 pb-12 px-4 border-t border-primary-slate/5" aria-labelledby="section-a-title">
+      <section id="parts-of-speech" class="w-full bg-canvas pt-16 pb-14 px-5 border-t border-primary-slate/10" aria-labelledby="section-a-title">
         <!-- Section Introduction -->
         <div class="text-center space-y-2">
           <h2 id="section-a-title" class="font-serif text-3xl md:text-4xl font-bold text-primary-slate">
@@ -97,7 +97,7 @@ import '../styles/global.css';
                     <path stroke-linecap="round" stroke-linejoin="round" d="M12 6.042A8.967 8.967 0 006 3.75c-1.052 0-2.062.18-3 .512v14.25A8.987 8.987 0 016 18c2.305 0 4.408.867 6 2.292m0-14.25a8.966 8.966 0 016-2.292c1.052 0 2.062.18 3 .512v14.25A8.987 8.987 0 0018 18a8.967 8.967 0 00-6 2.292m0-14.25v14.25" />
                   </svg>
                 </div>
-                <h3 class="text-base md:text-lg font-bold text-primary-slate group-hover:text-btn-accent transition-colors">Nouns Blueprint</h3>
+                <h3 class="text-base md:text-lg font-extrabold text-primary-slate group-hover:text-btn-accent transition-colors">Nouns Blueprint</h3>
               </div>
               <p class="text-secondary-sage text-xs md:text-sm leading-relaxed pt-4 pb-6">
                 Master naming structures: common, proper, material, abstract, collective, countable, and uncountable rules.
@@ -311,7 +311,7 @@ import '../styles/global.css';
             <div>
               <div class="space-y-1">
                 <h3 class="text-lg font-bold text-primary-slate">Present Tense Blueprint</h3>
-                <p class="text-secondary-sage text-xs font-medium">
+                <p class="text-secondary-sage text-xs font-semibold">
                   (Simple, Continuous, Perfect, Perfect Continuous)
                 </p>
               </div>
@@ -401,8 +401,8 @@ import '../styles/global.css';
     </main>
 
     <!-- Footer -->
-    <footer class="w-full bg-surface py-8 border-t border-primary-slate/5 text-center">
-      <div class="max-w-6xl mx-auto px-6 text-xs text-secondary-sage">
+    <footer class="w-full bg-surface/90 py-8 border-t border-primary-slate/10 text-center">
+      <div class="max-w-6xl mx-auto px-6 text-xs font-medium text-secondary-sage">
         &copy; {new Date().getFullYear()} Arilroot English. Built for maximum readability and visual structure.
       </div>
     </footer>

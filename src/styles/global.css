@@ -2,17 +2,27 @@
 
 @theme {
   --color-canvas: #EDF3EE;
-  --color-surface: #FFFFFF;
+  --color-surface: #FFFFFC;
   --color-primary-slate: #18221B;
-  --color-secondary-sage: #4A584E;
-  --color-btn-accent: #16A34A;
-  --color-btn-accent-hover: #15803D;
-  --color-btn-hover: #15803D;
-  --color-badge-bg: #E2E8F0;
-  --color-badge-text: #334155;
+  --color-secondary-sage: #3F4D43;
+  --color-btn-accent: #147A36;
+  --color-btn-accent-hover: #0F5F2C;
+  --color-btn-hover: #0F5F2C;
+  --color-badge-bg: #E2EAE3;
+  --color-badge-text: #2C3E33;
 
-  --font-sans: 'Outfit', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
-  --font-serif: 'Instrument Serif', Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-serif: 'Source Serif 4', Georgia, Cambria, "Times New Roman", Times, serif;
+  --font-mono: 'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace;
+
+  --radius-md: 0.5rem;
+  --radius-lg: 0.5rem;
+  --radius-xl: 0.5rem;
+  --radius-2xl: 0.5rem;
+
+  --shadow-2xs: 0 1px 2px rgb(24 34 27 / 0.05), 0 1px 0 rgb(255 255 255 / 0.7) inset;
+  --shadow-xs: 0 16px 36px -28px rgb(24 34 27 / 0.45), 0 1px 2px rgb(24 34 27 / 0.06);
+  --shadow-sm: 0 18px 44px -30px rgb(24 34 27 / 0.5), 0 1px 2px rgb(24 34 27 / 0.08);
 }
 
 html, body {
@@ -23,4 +33,64 @@ html, body {
   -moz-osx-font-smoothing: grayscale;
   margin: 0;
   padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  text-size-adjust: 100%;
+}
+
+body {
+  font-optical-sizing: auto;
+  font-size: 16px;
+  line-height: 1.65;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: rgb(20 122 54 / 0.18);
+  color: var(--color-btn-accent-hover);
+}
+
+h1,
+h2,
+h3,
+h4 {
+  letter-spacing: 0;
+}
+
+p {
+  max-width: 72ch;
+}
+
+a,
+button {
+  text-decoration-thickness: 0.08em;
+  text-underline-offset: 0.18em;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-btn-accent);
+  outline-offset: 3px;
+}
+
+strong {
+  color: var(--color-primary-slate);
+  font-weight: 750;
+}
+
+code {
+  font-family: var(--font-mono);
+  white-space: normal;
+}
+
+.font-serif {
+  font-optical-sizing: auto;
+}
+
+.text-btn-accent.bg-btn-accent\/5 {
+  background-color: rgb(20 122 54 / 0.08);
+  border-color: rgb(20 122 54 / 0.18);
+  box-shadow: 0 1px 0 rgb(255 255 255 / 0.55) inset;
+  color: var(--color-btn-accent);
 }
